@@ -14,6 +14,7 @@ const SITE_ENTRAINEMENT = '';
 const ACTIVITES = [
   {
     n: 1, couleur: '#D9542A',
+    outil: { nom: 'Tectoglob3D', url: 'https://cosphilog.fr/tectoglob3d/' },
     titre: 'Où se produisent les séismes et les éruptions volcaniques ?',
     court: 'Séismes, volcans et plaques',
     resume: 'Avec Tectoglob3D, on repère les zones actives et les zones calmes du globe, puis on délimite les plaques.',
@@ -124,6 +125,7 @@ const ACTIVITES = [
   },
   {
     n: 4, couleur: '#2A64A0',
+    outil: { nom: 'Tectoglob3D', url: 'https://cosphilog.fr/tectoglob3d/' },
     titre: 'Où les plaques disparaissent-elles ?',
     court: 'La subduction',
     resume: 'Les séismes profonds dessinent un plan incliné sous les fosses océaniques : une plaque plonge dans l’asthénosphère.',

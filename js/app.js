@@ -26,6 +26,7 @@
     correction: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>',
     quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.3-2.5 3.9M12 17.2h.01"/></svg>',
     tips: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg>',
+    externe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
     telecharger: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>',
     gauche: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>'
   };
@@ -145,7 +146,9 @@
       '</nav></div></div><section class="panneau"><div class="enveloppe" id="panneau"></div></section></div>';
     const p = $('#panneau');
     if (!onglet) {
-      p.innerHTML = '<p class="intro-panneau">Touche une page pour l’agrandir. Le PDF est prêt à imprimer en A4.</p>' +
+      p.innerHTML = (a.outil ? '<div class="outil"><p>Cette activité se fait avec <b>' + echap(a.outil.nom) + '</b>. Sur la tablette, pas besoin de scanner le QR-code : ouvre-le directement.</p>' +
+        '<a class="telecharger" href="' + a.outil.url + '" target="_blank" rel="noopener">' + IC.externe + 'Ouvrir ' + echap(a.outil.nom) + '</a></div>' : '') +
+        '<p class="intro-panneau">Touche une page pour l’agrandir. Le PDF est prêt à imprimer en A4.</p>' +
         docHTML('La fiche d’activité', a.docs.activite.pages + ' pages', a.docs.activite, 'Tectonique_activite_' + n + '.pdf') +
         (a.docs.annexe ? docHTML(a.docs.annexe.titre, 'À imprimer pour la modélisation', a.docs.annexe, 'Tectonique_activite_' + n + '_feuilles.pdf') : '') +
         docHTML('La fiche bilan', 'Le schéma bilan et le texte à compléter', a.docs.bilan, 'Tectonique_bilan_' + n + '.pdf');
