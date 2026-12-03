@@ -98,14 +98,14 @@ const ACTIVITES = [
       { k: 'savoir', t: 'À savoir par cœur', c: '**Dorsale** : très longue chaîne de montagnes sous-marine.\n**Rift** : vallée étroite et profonde, au sommet de la dorsale.\n**Plaine abyssale** : fond plat et très profond de l’océan.\nAu rift, les plaques **s’écartent** (c’est la **divergence**) et du **magma** forme de la nouvelle lithosphère océanique (du **basalte**).' },
       { k: 'methode', t: 'Calculer une vitesse moyenne', c: 'Vitesse = **distance ÷ durée**. Écris le calcul, le résultat **et l’unité** :\n38 cm ÷ 20 ans = **1,9 cm par an**.' },
       { k: 'calcul', t: 'Le calcul du sonar', c: 'Le son fait un **aller-retour** : divise d’abord le temps par 2, puis multiplie par 1 500 m/s.\n4 s → 2 s → 2 × 1 500 = **3 000 m**.' },
-      { k: 'piege', t: 'Le piège classique', c: 'Le rift est **un creux, pas un sommet** ! Sur le profil, c’est la petite vallée au milieu de la dorsale (– 3 600 m), entre deux crêtes (– 2 400 m).' },
-      { k: 'graphique', t: 'Construire un graphique', c: 'Des **croix (+)** au crayon, reliées **à la règle**, dans l’ordre. Des **axes avec leurs unités**. Un **titre** qui dit quoi et où : « Profil du fond de l’océan Atlantique ».' },
+      { k: 'piege', t: 'Le piège classique', c: 'Le rift est **un creux, pas un sommet** ! Sur le profil, c’est la petite vallée au sommet de la dorsale (– 3 500 m), entre deux crêtes (vers – 2 900 m).' },
+      { k: 'graphique', t: 'Construire un graphique', c: 'Des **croix (+)** au crayon, reliées **à la règle**, dans l’ordre. Des **axes avec leurs unités**. Un **titre** qui dit quoi et où : « Profil du fond de l’océan Atlantique ». Et toutes les **légendes** : dorsale, rift, les deux plaines abyssales et, aux deux bouts, les **continents** (la distance part de la côte américaine).' },
       { k: 'interro', t: 'Question type d’interro', q: 'Explique comment se forme la nouvelle lithosphère au niveau d’une dorsale.', c: 'Les deux plaques **s’écartent** : c’est la divergence. Du **magma**, venu de l’asthénosphère, remonte dans le **rift**, refroidit au contact de l’eau froide et forme du **basalte** : c’est la nouvelle **lithosphère océanique**.' }
     ],
     quiz: [
       { t: 'mot', q: 'Comment s’appelle la très longue chaîne de montagnes sous-marine au milieu des océans ?', a: ['dorsale', 'dorsale oceanique', 'dorsales'], x: 'La dorsale de l’Atlantique court du nord au sud de l’océan.' },
       { t: 'mot', q: 'Comment s’appelle la vallée étroite et profonde au sommet de la dorsale ?', a: ['rift'], x: 'C’est là que les plaques s’écartent et que le magma remonte.' },
-      { t: 'mot', q: 'Comment s’appelle le fond plat et très profond de l’océan ?', a: ['plaine abyssale', 'plaines abyssales'], x: 'Les plaines abyssales sont vers – 5 000 m dans l’Atlantique.' },
+      { t: 'mot', q: 'Comment s’appelle le fond plat et très profond de l’océan ?', a: ['plaine abyssale', 'plaines abyssales'], x: 'Les plaines abyssales sont vers – 5 500 m dans l’Atlantique.' },
       { t: 'qcm', q: 'Qui a découvert, en 1952, la vallée au sommet de la dorsale de l’Atlantique ?', o: ['Marie Tharp', 'Alfred Wegener', 'Kiyoo Wadati', 'Bruce Heezen'], x: 'Marie Tharp ; son collègue Bruce Heezen a d’abord refusé de la croire.' },
       { t: 'qcm', q: 'Quel argument a fini par convaincre Bruce Heezen ?', o: ['Les séismes se placent exactement dans la vallée', 'Une photo prise par satellite', 'Un plongeur a vu la vallée', 'Un volcan est sorti de l’eau'], x: 'On a reporté les séismes de l’Atlantique sur sa carte : ils étaient pile dans le rift.' },
       { t: 'qcm', q: 'Un écho revient au navire 6 secondes après l’émission du son. Quelle est la profondeur ? (Le son parcourt 1 500 m par seconde.)', o: ['4 500 m', '9 000 m', '1 500 m', '3 000 m'], x: 'Aller-retour : 6 ÷ 2 = 3 s pour l’aller, puis 3 × 1 500 = 4 500 m.' },
@@ -118,6 +118,7 @@ const ACTIVITES = [
       { t: 'qcm', q: 'Dans quel pays la dorsale de l’Atlantique sort-elle de l’eau ?', o: ['L’Islande', 'L’Irlande', 'Le Portugal', 'Le Canada'], x: 'En Islande, on peut marcher dans le rift.' },
       { t: 'qcm', img: 'img/web_b3.webp', q: 'Sur ce schéma, que désigne le numéro 2 ?', o: ['Le rift', 'La dorsale', 'Le magma', 'La lithosphère océanique'], x: 'Le 2 montre la vallée au sommet de la dorsale : le rift.' },
       { t: 'qcm', img: 'img/web_profil.webp', q: 'Sur ce profil du fond de l’Atlantique, que désigne le numéro 3 ?', o: ['Une plaine abyssale', 'Le rift', 'La dorsale', 'Une fosse océanique'], x: 'Le 3 montre un fond plat et très profond : une plaine abyssale.' },
+      { t: 'qcm', img: 'img/web_profil.webp', q: 'Sur ce profil, la distance est comptée depuis la côte américaine. Que désigne le numéro 6 ?', o: ['Le continent africain', 'Le continent nord-américain', 'Une plaine abyssale', 'La dorsale'], x: 'Le 6 est au bout du profil, à 6 300 km de la côte américaine : c’est l’Afrique.' },
       { t: 'vf', q: 'Au niveau d’une dorsale, les plaques s’écartent de plusieurs mètres par an.', a: false, x: 'Seulement de quelques centimètres par an (1,9 cm par an en Islande).' }
     ]
   },
